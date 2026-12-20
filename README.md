@@ -1,7 +1,7 @@
 <div align="center">
 
-# Hello, I am Aidyn!
-### Backend Software Engineer | Python & High-Load Architecture
+# Айдын
+### Разработчик
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aidyn-amantai-b141a0333)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AidynAmantai)
